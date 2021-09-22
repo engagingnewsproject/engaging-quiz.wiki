@@ -7,9 +7,11 @@ Create a new site in the Local app with these settings:
 
 Start the site.
 
-In terminal `cd` into your new site's plugins repo (`wp-content/plugins/`) and clone the repo:
+In terminal `cd` into your new site's plugins repo (`wp-content/plugins/`), clone the repo and enter the plugin's folder:
 
-    git clone 
+    git clone https://github.com/engagingnewsproject/engaging-quiz.git
+    
+    cd engaging-quiz-master
 
 Check node version:
 
