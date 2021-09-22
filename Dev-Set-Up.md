@@ -4,6 +4,37 @@ Check node version:
 
 Should be: `v8.11.1`
 
+> If not `v8.11.1` use nvm to check which versions you have available:
+
+    nvm list
+
+> Output example:
+
+    v6.12.0
+    v6.14.4
+    v8.7.0
+    v8.11.1
+    v11.6.0
+    v13.0.0
+    v13.0.1
+    v14.0.0
+    v14.10.1
+    v14.11.0
+    v15.0.0-rc.4
+    ->      v15.3.0
+    system
+    default -> node (-> v15.3.0)
+
+> Have nvm use the correct version:
+
+    nvm use 8.11.1
+
+> Recheck node version:
+
+    node --version
+
+> Should be: `v8.11.1`
+
 Check npm version:
 
     npm --version
@@ -26,7 +57,9 @@ In the plugin root directory `/plugins/engaging-quiz-master/` create a package.j
 
     npm init
 
-Need gulp local version @3.9.1:
+> Press enter to use default npm setup & type `yes` at the end.
+
+Next, you will need gulp local version @3.9.1:
 
     npm install --save-dev gulp@3.9.1
 
