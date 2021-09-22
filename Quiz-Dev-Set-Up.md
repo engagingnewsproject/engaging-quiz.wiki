@@ -7,7 +7,11 @@ Create a new site in the Local app with these settings:
 
 Start the site.
 
-In terminal check node version:
+In terminal `cd` into your new site's plugins repo (`wp-content/plugins/`) and clone the repo:
+
+    git clone 
+
+Check node version:
 
     node --version
 
