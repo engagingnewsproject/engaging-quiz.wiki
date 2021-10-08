@@ -1,6 +1,6 @@
 Create a new site in the Local app with these settings:
 
-    Web server: nginx
+    Web server: Apache
     PHP version: 7.3.5
     Database: MySQL 8.0.16
     WordPress Version: 5.8.0 (or above)
