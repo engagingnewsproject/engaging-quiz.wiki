@@ -88,3 +88,9 @@ Start your dev site:
     gulp
 
 _Pretty much the same as Gulp's quick setup [instructions](https://gulpjs.com/docs/en/getting-started/quick-start). But Gulp v3.9.1 is needed._
+
+*Bug Fix for Quiz Tool Preview*
+Open the local folder you created and navigate to the file enp-quiz-config.php and make the following changes:
+    Replace all instances of the words engaging-quiz-master with enp-quiz
+
+
