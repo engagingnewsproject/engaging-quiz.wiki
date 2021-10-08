@@ -91,7 +91,7 @@ _Pretty much the same as Gulp's quick setup [instructions](https://gulpjs.com/do
 
 ### *Bug Fix for Quiz Tool Preview*
 
-Open the local folder you created and navigate to the file enp-quiz-config.php and make the following changes:
+Open the local folder you created, navigate to the file enp-quiz-config.php, and make the following changes:
 
     Replace all instances of the words engaging-quiz-master with enp-quiz
 
