@@ -105,3 +105,52 @@ Open the local folder you created, navigate to the file enp-quiz-config.php, and
 2) #### local app might be configured incorrectly 
 
     - [Local App Help Docs](https://localwp.com/help-docs/)
+
+3) `.htaccess` file misconfiguration
+
+    - ex incorrect `.htaccess` file:
+
+```
+Redirect 301 /create-a-quiz/ localhost:10024/quiz-creator/
+
+
+# BEGIN WordPress
+# The directives (lines) between "BEGIN WordPress" and "END WordPress" are
+# dynamically generated, and should only be modified via WordPress filters.
+# Any changes to the directives between these markers will be overwritten.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^quiz-embed/([0-9]+)?$ //Users/lukecarlhartman/Local Sites/cme-quiz/app/public/wp-content/plugins/enp-quiz/public/quiz-take/templates/quiz.php?quiz_id=$1 [QSA,L]
+RewriteRule ^ab-embed/([0-9]+)?$ //Users/lukecarlhartman/Local Sites/cme-quiz/app/public/wp-content/plugins/enp-quiz/public/quiz-take/templates/ab-test.php?ab_test_id=$1 [QSA,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress
+```
+
+- correct `.htaccess` file (on a working local site)
+
+```
+# BEGIN WordPress
+# The directives (lines) between "BEGIN WordPress" and "END WordPress" are
+# dynamically generated, and should only be modified via WordPress filters.
+# Any changes to the directives between these markers will be overwritten.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^quiz-embed/([0-9]+)?$ /wp-content/plugins/engaging-quiz/public/quiz-take/templates/quiz.php?quiz_id=$1 [QSA,L]
+RewriteRule ^ab-embed/([0-9]+)?$ /wp-content/plugins/engaging-quiz/public/quiz-take/templates/ab-test.php?ab_test_id=$1 [QSA,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress
+```
