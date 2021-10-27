@@ -11,7 +11,7 @@ In terminal `cd` into your new site's plugins repo (`wp-content/plugins/`), clon
 
     git clone https://github.com/engagingnewsproject/engaging-quiz.git
     
-    cd engaging-quiz-master
+    cd engaging-quiz
 
 Check node version:
 
