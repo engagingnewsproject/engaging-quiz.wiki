@@ -154,3 +154,9 @@ RewriteRule . /index.php [L]
 
 # END WordPress
 ```
+
+## A FIX?
+
+- rename your `.htaccess` file to something like `.htaccess-1` or something, reopen WP Admin from the Local App. Your `.htaccess` file will be recreated & the site should work.
+
+- when activating the plugin your site's `.htaccess` file is altered by the quiz plugin. Compare the file paths in the `.htaccess` file with your website's file directory & make sure the directory paths are correct. Otherwise you will get a white screen when clicking the Quiz Creator menu item from WP Admin.
