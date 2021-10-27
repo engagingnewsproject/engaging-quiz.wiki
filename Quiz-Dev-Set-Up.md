@@ -98,3 +98,10 @@ Open the local folder you created, navigate to the file enp-quiz-config.php, and
     Replace all instances of the words engaging-quiz-master with enp-quiz
 
 
+## Troubleshooting
+
+1) #### local URL might be incorrect in (.htaccess or enp-quiz-config.php)
+
+2) #### local app might be configured incorrectly 
+
+    - [Local App Help Docs](https://localwp.com/help-docs/)
