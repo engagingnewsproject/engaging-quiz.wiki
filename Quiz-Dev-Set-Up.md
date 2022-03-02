@@ -19,7 +19,7 @@ Check node version:
 
 Should be: `v8.11.1`
 
-> If not `v8.11.1` use nvm to check which versions you have available:
+> If not `v8.11.1` use nvm([Volta](https://docs.volta.sh/guide/) for windows) to check which versions you have available:
 
     nvm list
 
@@ -88,6 +88,8 @@ Start your dev site:
     gulp
 
 _Pretty much the same as Gulp's quick setup [instructions](https://gulpjs.com/docs/en/getting-started/quick-start). But Gulp v3.9.1 is needed._
+
+_If you get “cannot find module gulp-sass” on running `gulp` run `npm install gulp-sass --save-dev`. This installs and saves gulp-sass in package.json file for future use._
 
 ### *Bug Fix for Quiz Tool Preview*
 
