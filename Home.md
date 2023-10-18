@@ -69,3 +69,8 @@ These are the details for a working version. In case you local env wont work in 
 This class defines all code for processing and saving quizzes:
 
 `database/class-enp_quiz_save_quiz.php` function `sanitize_array` sanitizes all keys and values of the quiz array.
+
+- Validate the json returned:
+
+Trigger the action that makes the AJAX request, and you'll see the request and response details. Look for the response content in the "Response" tab, and it should indicate whether the response is valid JSON or not.
+
