@@ -63,3 +63,9 @@ These are the details for a working version. In case you local env wont work in 
 - MySQL 8.0.16
 - WordPress v6.3.2
 - Theme: should work on any theme, but the working version was on [GeneratePress](https://generatepress.com/) Version: 3.3.1
+
+# JSON 
+
+This class defines all code for processing and saving quizzes:
+
+`database/class-enp_quiz_save_quiz.php` function `sanitize_array` sanitizes all keys and values of the quiz array.
