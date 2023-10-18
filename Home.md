@@ -53,3 +53,13 @@ Advanced settings/Rewrite type: `break`
 # Look at the data:
 
 http://data.mediaengagement.org/quiz-creator/#/sites
+
+# Local Working Env Details
+
+These are the details for a working version. In case you local env wont work in general or if the quiz embed pages are returning a 404:
+
+- Web server: Apache
+- PHP Version: ^8.0.0
+- MySQL 8.0.16
+- WordPress v6.3.2
+- Theme: should work on any theme, but the working version was on [GeneratePress](https://generatepress.com/) Version: 3.3.1
